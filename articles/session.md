@@ -463,7 +463,7 @@
     #> Socket(s):                               1
     #> Stepping:                                0
     #> Frequency boost:                         enabled
-    #> CPU(s) scaling MHz:                      70%
+    #> CPU(s) scaling MHz:                      95%
     #> CPU max MHz:                             5060.9761
     #> CPU min MHz:                             1219.5129
     #> BogoMIPS:                                4990.76
@@ -498,6 +498,6 @@
 ## Memory
 
     #>                total        used        free      shared  buff/cache   available
-    #> Mem:            44Gi        29Gi       1.9Gi        13Mi        14Gi        15Gi
-    #> Swap:           22Gi       700Ki        22Gi
-    #> Total:          66Gi        29Gi        24Gi
+    #> Mem:            44Gi       6.8Gi        29Gi        11Mi       8.4Gi        37Gi
+    #> Swap:           22Gi       2.9Mi        22Gi
+    #> Total:          66Gi       6.8Gi        52Gi
