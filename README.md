@@ -1,7 +1,7 @@
 gammaADF
 ================
 Ivan Jacob Agaloos Pesigan
-2026-12-10 15:22:46
+2026-12-10 15:48:47
 
 <!-- README.md is generated from .setup/readme/README.Rmd. Please edit that file -->
 
