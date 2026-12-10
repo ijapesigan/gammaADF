@@ -2,8 +2,7 @@
 # The one test file that runs on CRAN: fast; checks that the package loads.
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::test_that(
       desc = paste(text, "the package loads"),
       code = {

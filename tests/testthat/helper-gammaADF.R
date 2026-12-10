@@ -22,8 +22,10 @@
 }
 
 # Deviation scores of n draws of k standard normal variables.
-.GammaADFDeviation <- function(n,
-                               k) {
+.GammaADFDeviation <- function(
+  n,
+  k
+) {
   scale(
     x = matrix(
       data = stats::rnorm(n = n * k),
